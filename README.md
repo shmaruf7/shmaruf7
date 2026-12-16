@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm SH Maruf 👋
 
-<!--
-**shmaruf7/shmaruf7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer based in Bangladesh, focused on building practical web applications with **PHP, Laravel, React, and JavaScript**.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [School Fees App](https://github.com/shmaruf7/school_fees_app) — A community-focused school management app for student records, fees, exams, and results. Built with Flask and SQLAlchemy.
+- [Quiz System](https://github.com/shmaruf7/QUIZ-SYSTEM) — A PHP and MySQL quiz application with user accounts, quizzes, results, and performance views.
+
+## Current focus
+
+Building full-stack projects and strengthening my skills across backend development, frontend interfaces, and application design.
+
+## Technologies
+
+PHP · Laravel · React · JavaScript
